@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7242233451bc2be941e2d638e88acdc9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7242233451bc2be941e2d638e88acdc9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7242233451bc2be941e2d638e88acdc9 = L.map(
+                "map_7242233451bc2be941e2d638e88acdc9",
+                {
+                    center: [12.96488, 77.656834],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9ec37117cf730c4c394fdbf1d8397003 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9ec37117cf730c4c394fdbf1d8397003.addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+            var marker_5a73ef9cf2103323a7389624f8dce59e = L.marker(
+                [12.96488, 77.656834],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_0220bb91203d0b31af3951cad04b0343 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_460ff1f58da1b21ec9c63d7303c40abe = $(`<div id="html_460ff1f58da1b21ec9c63d7303c40abe" style="width: 100.0%; height: 100.0%;">YOU(12.964880,77.656834)</div>`)[0];
+                popup_0220bb91203d0b31af3951cad04b0343.setContent(html_460ff1f58da1b21ec9c63d7303c40abe);
+            
+        
+
+        marker_5a73ef9cf2103323a7389624f8dce59e.bindPopup(popup_0220bb91203d0b31af3951cad04b0343)
+        ;
+
+        
+    
+    
+            var marker_03e1b7f055033042bd71e838f6ca8146 = L.marker(
+                [12.9683434, 77.6508082],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_c474f9ec5cf345df96ae0ec899df2315 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c01ea375a74fbd70e42313ff0a5b6ba2 = $(`<div id="html_c01ea375a74fbd70e42313ff0a5b6ba2" style="width: 100.0%; height: 100.0%;">Dr Chaitanyas Hospital</div>`)[0];
+                popup_c474f9ec5cf345df96ae0ec899df2315.setContent(html_c01ea375a74fbd70e42313ff0a5b6ba2);
+            
+        
+
+        marker_03e1b7f055033042bd71e838f6ca8146.bindPopup(popup_c474f9ec5cf345df96ae0ec899df2315)
+        ;
+
+        
+    
+    
+            var marker_038346183c00fd3975a1176ccac01a5a = L.marker(
+                [12.9726365, 77.6485734],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_4382a665b8e1222189aa0f82ec7c6079 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aca9e4aea9e01536c5e6df29f2b1db4a = $(`<div id="html_aca9e4aea9e01536c5e6df29f2b1db4a" style="width: 100.0%; height: 100.0%;">Bharghavi Reddy Women and Children Hospital</div>`)[0];
+                popup_4382a665b8e1222189aa0f82ec7c6079.setContent(html_aca9e4aea9e01536c5e6df29f2b1db4a);
+            
+        
+
+        marker_038346183c00fd3975a1176ccac01a5a.bindPopup(popup_4382a665b8e1222189aa0f82ec7c6079)
+        ;
+
+        
+    
+    
+            var marker_1e9266a2749da6976ea86062f19e86e4 = L.marker(
+                [12.9738195, 77.6461409],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_5b6f2b5dc74d7425e0d8b69fdbd4cc3c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13c7f7b998b5438c89aba3a6a2b83ab1 = $(`<div id="html_13c7f7b998b5438c89aba3a6a2b83ab1" style="width: 100.0%; height: 100.0%;">Axon Speciality Hospital</div>`)[0];
+                popup_5b6f2b5dc74d7425e0d8b69fdbd4cc3c.setContent(html_13c7f7b998b5438c89aba3a6a2b83ab1);
+            
+        
+
+        marker_1e9266a2749da6976ea86062f19e86e4.bindPopup(popup_5b6f2b5dc74d7425e0d8b69fdbd4cc3c)
+        ;
+
+        
+    
+    
+            var marker_905163aa94f9fb44daf97d28d92b3de2 = L.marker(
+                [12.973007, 77.641386],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_0ef3542e5c451f5bffd63a29cbdf0e9b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5bc79eadd5d9fa8c3d403a65612119d6 = $(`<div id="html_5bc79eadd5d9fa8c3d403a65612119d6" style="width: 100.0%; height: 100.0%;">G. G. Hospital</div>`)[0];
+                popup_0ef3542e5c451f5bffd63a29cbdf0e9b.setContent(html_5bc79eadd5d9fa8c3d403a65612119d6);
+            
+        
+
+        marker_905163aa94f9fb44daf97d28d92b3de2.bindPopup(popup_0ef3542e5c451f5bffd63a29cbdf0e9b)
+        ;
+
+        
+    
+    
+            var marker_6db952837aea215966cb43542d653d8c = L.marker(
+                [12.9750457, 77.6362898],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_78afb9ff19dfa2a38c4f0bd4e203f31c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6f2e8bb16d3c5cb1d37b599539430325 = $(`<div id="html_6f2e8bb16d3c5cb1d37b599539430325" style="width: 100.0%; height: 100.0%;">Navashakthi Nethralaya</div>`)[0];
+                popup_78afb9ff19dfa2a38c4f0bd4e203f31c.setContent(html_6f2e8bb16d3c5cb1d37b599539430325);
+            
+        
+
+        marker_6db952837aea215966cb43542d653d8c.bindPopup(popup_78afb9ff19dfa2a38c4f0bd4e203f31c)
+        ;
+
+        
+    
+    
+            var marker_d44aae7e0c36c57641b896b78d06ba4a = L.marker(
+                [12.9817147, 77.6285585],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_97a2c6d273114ca3ade9984f64e1e8c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a036d3dfd7d3acf0f7f3ee7b0f074ea = $(`<div id="html_5a036d3dfd7d3acf0f7f3ee7b0f074ea" style="width: 100.0%; height: 100.0%;">Sadhana Eye Hospital</div>`)[0];
+                popup_97a2c6d273114ca3ade9984f64e1e8c1.setContent(html_5a036d3dfd7d3acf0f7f3ee7b0f074ea);
+            
+        
+
+        marker_d44aae7e0c36c57641b896b78d06ba4a.bindPopup(popup_97a2c6d273114ca3ade9984f64e1e8c1)
+        ;
+
+        
+    
+    
+            var marker_2b5c29f55ae4991955c9ef592003e683 = L.marker(
+                [12.9864397, 77.6197261],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_9dd19724db6ea990e8b74a07fb02e287 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_304f0a47d152a54832b8761aad2fd749 = $(`<div id="html_304f0a47d152a54832b8761aad2fd749" style="width: 100.0%; height: 100.0%;">Lakeside Medical Center And Hospital</div>`)[0];
+                popup_9dd19724db6ea990e8b74a07fb02e287.setContent(html_304f0a47d152a54832b8761aad2fd749);
+            
+        
+
+        marker_2b5c29f55ae4991955c9ef592003e683.bindPopup(popup_9dd19724db6ea990e8b74a07fb02e287)
+        ;
+
+        
+    
+    
+            var marker_119fe2b11997ecd023621c2e6075ab41 = L.marker(
+                [12.9897155, 77.6107786],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_044424dbf432ce50611618f909156652 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbc8f13ff95891dd0eae2621317eb4cf = $(`<div id="html_fbc8f13ff95891dd0eae2621317eb4cf" style="width: 100.0%; height: 100.0%;">Timmaya Road Meternity Hospital</div>`)[0];
+                popup_044424dbf432ce50611618f909156652.setContent(html_fbc8f13ff95891dd0eae2621317eb4cf);
+            
+        
+
+        marker_119fe2b11997ecd023621c2e6075ab41.bindPopup(popup_044424dbf432ce50611618f909156652)
+        ;
+
+        
+    
+    
+            var marker_7a808149d80baa6f9fda186352f74c83 = L.marker(
+                [12.9852083, 77.6022212],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_596ad188b3d3962baa81d2c14a8277ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eeb37a36ac18a0e2e9d4ccb2ed563fc5 = $(`<div id="html_eeb37a36ac18a0e2e9d4ccb2ed563fc5" style="width: 100.0%; height: 100.0%;">Vagh Eye Centre</div>`)[0];
+                popup_596ad188b3d3962baa81d2c14a8277ec.setContent(html_eeb37a36ac18a0e2e9d4ccb2ed563fc5);
+            
+        
+
+        marker_7a808149d80baa6f9fda186352f74c83.bindPopup(popup_596ad188b3d3962baa81d2c14a8277ec)
+        ;
+
+        
+    
+    
+            var marker_3691c8663e96570f2cc886d17477f659 = L.marker(
+                [12.9911307, 77.5937662],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_a42e833185e3af8b846c855a85cd7979 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afcfb14a57f85273fb1a01e8008acb30 = $(`<div id="html_afcfb14a57f85273fb1a01e8008acb30" style="width: 100.0%; height: 100.0%;">Bhagawan Mahaveer Jain Heart Centre</div>`)[0];
+                popup_a42e833185e3af8b846c855a85cd7979.setContent(html_afcfb14a57f85273fb1a01e8008acb30);
+            
+        
+
+        marker_3691c8663e96570f2cc886d17477f659.bindPopup(popup_a42e833185e3af8b846c855a85cd7979)
+        ;
+
+        
+    
+    
+            var marker_24d98197b064a6ca02ac3e4063d80837 = L.marker(
+                [12.991414, 77.5925026],
+                {
+}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+    
+        var popup_2f30af79ad4725e16426bb576ebc49fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a40de5e13903c7487e051a7515d5e838 = $(`<div id="html_a40de5e13903c7487e051a7515d5e838" style="width: 100.0%; height: 100.0%;">Al-Ameen Hospital</div>`)[0];
+                popup_2f30af79ad4725e16426bb576ebc49fa.setContent(html_a40de5e13903c7487e051a7515d5e838);
+            
+        
+
+        marker_24d98197b064a6ca02ac3e4063d80837.bindPopup(popup_2f30af79ad4725e16426bb576ebc49fa)
+        ;
+
+        
+    
+    
+            var poly_line_53eb05273bd37190b3172fc5e1ee5eda = L.polyline(
+                [[12.96488, 77.656834], [12.9683434, 77.6508082], [12.9726365, 77.6485734], [12.9738195, 77.6461409], [12.973007, 77.641386], [12.9750457, 77.6362898], [12.9817147, 77.6285585], [12.9864397, 77.6197261], [12.9897155, 77.6107786], [12.9852083, 77.6022212], [12.9911307, 77.5937662], [12.991414, 77.5925026]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_7242233451bc2be941e2d638e88acdc9);
+        
+</script>
+</html>
